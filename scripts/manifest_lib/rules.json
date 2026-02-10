@@ -1,0 +1,29 @@
+{
+  "component_role": {
+    "text_note_prefixes": ["说明：", "说明:"],
+    "chart_keywords": ["分析", "趋势", "分布", "占比", "排名", "对比", "走势", "明细", "图表"],
+    "kpi_keywords": ["销售", "目标", "完成", "发货", "纯销", "回款", "费用", "额", "率"],
+    "thresholds": {
+      "big_number_font_size": 20,
+      "panel_height_min": 200,
+      "label_height_max": 50
+    }
+  },
+  "text_role": {
+    "unit_patterns": [
+      "[（(].{1,6}[）)]",
+      "(万元|万|元|%|％|个|件|吨|箱|人)"
+    ],
+    "value_ratio_pattern": "-?[\\d,.]+\\s*[%％]",
+    "value_pattern": "-?[\\d,]+(\\.\\d+)?\\s*(元|万|万元)?",
+    "axis_tick_font_size_max": 13,
+    "legend_font_size_max": 12,
+    "system_ui": {
+        "time_pattern": "\\d{1,2}:\\d{2}",
+        "status_bar_height_ratio": 0.05
+    }
+  },
+  "orphan_group": {
+    "row_height_threshold": 50
+  }
+}
